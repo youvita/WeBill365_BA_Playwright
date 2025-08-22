@@ -1,0 +1,79 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="61.374533">
+<testsuite name="login-and-bill-flow-optimized.spec.ts" timestamp="2025-08-22T08:51:31.986Z" hostname="chromium" tests="4" failures="0" skipped="0" time="37.278" errors="0">
+<testcase name="Login and Bill Creation Flow - Optimized › should verify login was successful and bills page is accessible" classname="login-and-bill-flow-optimized.spec.ts" time="3.931">
+<system-out>
+<![CDATA[🔐 Logging in once for all tests...
+✅ Login completed - session ready for all tests
+✅ Login verification completed
+]]>
+</system-out>
+</testcase>
+<testcase name="Login and Bill Creation Flow - Optimized › should verify tax bill creation form accessibility" classname="login-and-bill-flow-optimized.spec.ts" time="15.159">
+<system-out>
+<![CDATA[🔍 Found dropdown input field, entering customer name: Chan Youvita
+✅ Customer options found for: Chan Youvita
+✅ Successfully checked customer checkbox using selector: label:has-text("Chan Youvita") input[type="checkbox"]
+🔍 Attempting to dismiss customer dropdown...
+✅ Dismissed customer dropdown by clicking outside
+✅ Customer dropdown successfully dismissed
+✅ Memo filled
+🔍 Step 1: Clicking on item name input field...
+🔍 Step 2: Inputting 'AI Generated' into input box...
+🔍 Step 3: Selecting item from dropdown list...
+🔍 Looking for item option: AI Generated
+🎯 Found item option: AI Generated
+✅ Successfully selected item: AI Generated
+🔍 Step 4: Inputting item details...
+✅ Found uom input
+✅ Found qty input
+✅ Found price input
+✅ Found memo input
+🔍 Step 5: Clicking create button...
+✅ Search functionality verified
+✅ Bill creation form accessibility verified
+]]>
+</system-out>
+</testcase>
+<testcase name="Login and Bill Creation Flow - Optimized › should verify commercial bill creation form accessibility" classname="login-and-bill-flow-optimized.spec.ts" time="17.918">
+<system-out>
+<![CDATA[🔍 Found dropdown input field, entering customer name: Chan Youvita
+✅ Customer options found for: Chan Youvita
+✅ Successfully checked customer checkbox using selector: label:has-text("Chan Youvita") input[type="checkbox"]
+🔍 Attempting to dismiss customer dropdown...
+✅ Dismissed customer dropdown by clicking outside
+✅ Customer dropdown successfully dismissed
+✅ Memo filled
+🔍 Step 1: Clicking on item name input field...
+🔍 Step 2: Inputting 'AI Generated' into input box...
+🔍 Step 3: Selecting item from dropdown list...
+🔍 Looking for item option: AI Generated
+🎯 Found item option: AI Generated
+✅ Successfully selected item: AI Generated
+🔍 Step 4: Inputting item details...
+✅ Found uom input
+✅ Found qty input
+✅ Found price input
+✅ Found memo input
+🔍 Step 5: Clicking create button...
+✅ Bill creation form accessibility verified
+]]>
+</system-out>
+</testcase>
+<testcase name="Login and Bill Creation Flow - Optimized › should verify search functionality" classname="login-and-bill-flow-optimized.spec.ts" time="0.27">
+<system-out>
+<![CDATA[✅ Search functionality verified
+✅ Bills table structure verified
+✅ Search functionality verified
+✅ Bills table structure verified
+⏳ Waiting 15 seconds before closing browser...
+💡 You can manually close the browser anytime during this period
+⏰ 15 seconds remaining...
+⏰ 12 seconds remaining...
+⏰ 9 seconds remaining...
+⏰ 6 seconds remaining...
+⏰ 3 seconds remaining...
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,432 @@
+{
+  "config": {
+    "configFile": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/playwright.config.ts",
+    "rootDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/global-setup.ts",
+    "globalTeardown": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/chanyouvita/CursorWorkspace/webill365_ba_playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.54.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login-and-bill-flow-optimized.spec.ts",
+      "file": "login-and-bill-flow-optimized.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login and Bill Creation Flow - Optimized",
+          "file": "login-and-bill-flow-optimized.spec.ts",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should verify login was successful and bills page is accessible",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3931,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "🔐 Logging in once for all tests...\n"
+                        },
+                        {
+                          "text": "✅ Login completed - session ready for all tests\n"
+                        },
+                        {
+                          "text": "✅ Login verification completed\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-22T08:51:32.673Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "acedbbc2242a912978c4-882d737d7c60537bf088",
+              "file": "login-and-bill-flow-optimized.spec.ts",
+              "line": 50,
+              "column": 7
+            },
+            {
+              "title": "should verify tax bill creation form accessibility",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15159,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "🔍 Found dropdown input field, entering customer name: Chan Youvita\n"
+                        },
+                        {
+                          "text": "✅ Customer options found for: Chan Youvita\n"
+                        },
+                        {
+                          "text": "✅ Successfully checked customer checkbox using selector: label:has-text(\"Chan Youvita\") input[type=\"checkbox\"]\n"
+                        },
+                        {
+                          "text": "🔍 Attempting to dismiss customer dropdown...\n"
+                        },
+                        {
+                          "text": "✅ Dismissed customer dropdown by clicking outside\n"
+                        },
+                        {
+                          "text": "✅ Customer dropdown successfully dismissed\n"
+                        },
+                        {
+                          "text": "✅ Memo filled\n"
+                        },
+                        {
+                          "text": "🔍 Step 1: Clicking on item name input field...\n"
+                        },
+                        {
+                          "text": "🔍 Step 2: Inputting 'AI Generated' into input box...\n"
+                        },
+                        {
+                          "text": "🔍 Step 3: Selecting item from dropdown list...\n"
+                        },
+                        {
+                          "text": "🔍 Looking for item option: AI Generated\n"
+                        },
+                        {
+                          "text": "🎯 Found item option: AI Generated\n"
+                        },
+                        {
+                          "text": "✅ Successfully selected item: AI Generated\n"
+                        },
+                        {
+                          "text": "🔍 Step 4: Inputting item details...\n"
+                        },
+                        {
+                          "text": "✅ Found uom input\n"
+                        },
+                        {
+                          "text": "✅ Found qty input\n"
+                        },
+                        {
+                          "text": "✅ Found price input\n"
+                        },
+                        {
+                          "text": "✅ Found memo input\n"
+                        },
+                        {
+                          "text": "🔍 Step 5: Clicking create button...\n"
+                        },
+                        {
+                          "text": "✅ Search functionality verified\n"
+                        },
+                        {
+                          "text": "✅ Bill creation form accessibility verified\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-22T08:51:44.501Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "acedbbc2242a912978c4-b5896eecbc96be654cd7",
+              "file": "login-and-bill-flow-optimized.spec.ts",
+              "line": 66,
+              "column": 7
+            },
+            {
+              "title": "should verify commercial bill creation form accessibility",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17918,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "🔍 Found dropdown input field, entering customer name: Chan Youvita\n"
+                        },
+                        {
+                          "text": "✅ Customer options found for: Chan Youvita\n"
+                        },
+                        {
+                          "text": "✅ Successfully checked customer checkbox using selector: label:has-text(\"Chan Youvita\") input[type=\"checkbox\"]\n"
+                        },
+                        {
+                          "text": "🔍 Attempting to dismiss customer dropdown...\n"
+                        },
+                        {
+                          "text": "✅ Dismissed customer dropdown by clicking outside\n"
+                        },
+                        {
+                          "text": "✅ Customer dropdown successfully dismissed\n"
+                        },
+                        {
+                          "text": "✅ Memo filled\n"
+                        },
+                        {
+                          "text": "🔍 Step 1: Clicking on item name input field...\n"
+                        },
+                        {
+                          "text": "🔍 Step 2: Inputting 'AI Generated' into input box...\n"
+                        },
+                        {
+                          "text": "🔍 Step 3: Selecting item from dropdown list...\n"
+                        },
+                        {
+                          "text": "🔍 Looking for item option: AI Generated\n"
+                        },
+                        {
+                          "text": "🎯 Found item option: AI Generated\n"
+                        },
+                        {
+                          "text": "✅ Successfully selected item: AI Generated\n"
+                        },
+                        {
+                          "text": "🔍 Step 4: Inputting item details...\n"
+                        },
+                        {
+                          "text": "✅ Found uom input\n"
+                        },
+                        {
+                          "text": "✅ Found qty input\n"
+                        },
+                        {
+                          "text": "✅ Found price input\n"
+                        },
+                        {
+                          "text": "✅ Found memo input\n"
+                        },
+                        {
+                          "text": "🔍 Step 5: Clicking create button...\n"
+                        },
+                        {
+                          "text": "✅ Bill creation form accessibility verified\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-22T08:51:59.668Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "acedbbc2242a912978c4-5218a85c960c0870182a",
+              "file": "login-and-bill-flow-optimized.spec.ts",
+              "line": 103,
+              "column": 7
+            },
+            {
+              "title": "should verify search functionality",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 270,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✅ Search functionality verified\n"
+                        },
+                        {
+                          "text": "✅ Bills table structure verified\n"
+                        },
+                        {
+                          "text": "✅ Search functionality verified\n"
+                        },
+                        {
+                          "text": "✅ Bills table structure verified\n"
+                        },
+                        {
+                          "text": "⏳ Waiting 15 seconds before closing browser...\n"
+                        },
+                        {
+                          "text": "💡 You can manually close the browser anytime during this period\n"
+                        },
+                        {
+                          "text": "⏰ 15 seconds remaining...\n"
+                        },
+                        {
+                          "text": "⏰ 12 seconds remaining...\n"
+                        },
+                        {
+                          "text": "⏰ 9 seconds remaining...\n"
+                        },
+                        {
+                          "text": "⏰ 6 seconds remaining...\n"
+                        },
+                        {
+                          "text": "⏰ 3 seconds remaining...\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-08-22T08:52:17.598Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "acedbbc2242a912978c4-ea0847cb2b733bc305cf",
+              "file": "login-and-bill-flow-optimized.spec.ts",
+              "line": 126,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-08-22T08:51:31.839Z",
+    "duration": 61374.533,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

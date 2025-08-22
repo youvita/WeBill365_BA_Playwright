@@ -1,0 +1,23 @@
+{
+  "name": "cursor-playwright-e2e",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:dev": "TEST_ENV=development playwright test",
+    "test:staging": "TEST_ENV=staging playwright test",
+    "test:test": "TEST_ENV=test playwright test",
+    "test:prod": "TEST_ENV=production playwright test",
+    "test:dev:headed": "TEST_ENV=development playwright test --headed",
+    "test:staging:headed": "TEST_ENV=staging playwright test --headed",
+    "test:test:headed": "TEST_ENV=test playwright test --headed",
+    "test:prod:headed": "TEST_ENV=production playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0"
+  }
+}
